@@ -1,0 +1,933 @@
+{
+  "generatedAt": "2026-06-21T02:33:59.287Z",
+  "baseUrl": "http://127.0.0.1:8787",
+  "evaluatedSymbols": 40,
+  "failedSymbols": 10,
+  "failed": [
+    {
+      "symbol": "AVAXUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"AVAXUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:AVAXUSDT:1M\"}"
+    },
+    {
+      "symbol": "YFIUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"YFIUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:YFIUSDT:1M\"}"
+    },
+    {
+      "symbol": "JASMYUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"JASMYUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:JASMYUSDT:1M\"}"
+    },
+    {
+      "symbol": "KSMUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"KSMUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:KSMUSDT:1M\"}"
+    },
+    {
+      "symbol": "GMTUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"GMTUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:GMTUSDT:1M\"}"
+    },
+    {
+      "symbol": "ROSEUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"ROSEUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:ROSEUSDT:1M\"}"
+    },
+    {
+      "symbol": "INJUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"INJUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:INJUSDT:1M\"}"
+    },
+    {
+      "symbol": "ENSUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"ENSUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:ENSUSDT:1M\"}"
+    },
+    {
+      "symbol": "FLOWUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"FLOWUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:FLOWUSDT:1M\"}"
+    },
+    {
+      "symbol": "RSRUSDT",
+      "market": "CRYPTO",
+      "error": "503:{\"error\":\"market_data_unavailable\",\"symbol\":\"RSRUSDT\",\"timeframe\":\"1M\",\"reason\":\"provider_cache_miss:RSRUSDT:1M\"}"
+    }
+  ],
+  "settings": {
+    "stride": 12,
+    "horizon": 10,
+    "concurrency": 2,
+    "requestDelayMs": 400,
+    "limit": 50,
+    "minRuleScore": 58,
+    "topN": 5,
+    "eligibleOnly": true
+  },
+  "samples": {
+    "totalSignals": 237,
+    "probabilitySources": [
+      "rule-calibrated"
+    ],
+    "modelMode": "baseline-meta"
+  },
+  "variants": {
+    "ruleCandidates": {
+      "all": {
+        "signals": 237,
+        "tp1": 51,
+        "sl": 91,
+        "timeout": 95,
+        "invalid": 0,
+        "winRateTp1": 21.52,
+        "stopRate": 38.4,
+        "timeoutRate": 40.08,
+        "avgScore": 71.68,
+        "avgMl": 70.49,
+        "avgEdge": 76.95,
+        "expectancyR": 0.064
+      },
+      "vn_stock": {
+        "signals": 65,
+        "tp1": 12,
+        "sl": 23,
+        "timeout": 30,
+        "invalid": 0,
+        "winRateTp1": 18.46,
+        "stopRate": 35.38,
+        "timeoutRate": 46.15,
+        "avgScore": 71.58,
+        "avgMl": 66.06,
+        "avgEdge": 72.08,
+        "expectancyR": 0.136
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 172,
+        "tp1": 39,
+        "sl": 68,
+        "timeout": 65,
+        "invalid": 0,
+        "winRateTp1": 22.67,
+        "stopRate": 39.53,
+        "timeoutRate": 37.79,
+        "avgScore": 71.72,
+        "avgMl": 72.17,
+        "avgEdge": 78.8,
+        "expectancyR": 0.036
+      }
+    },
+    "executableAPlus": {
+      "all": {
+        "signals": 9,
+        "tp1": 3,
+        "sl": 3,
+        "timeout": 3,
+        "invalid": 0,
+        "winRateTp1": 33.33,
+        "stopRate": 33.33,
+        "timeoutRate": 33.33,
+        "avgScore": 83.89,
+        "avgMl": 94,
+        "avgEdge": 100,
+        "expectancyR": 0.277
+      },
+      "vn_stock": {
+        "signals": 2,
+        "tp1": 0,
+        "sl": 2,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 100,
+        "timeoutRate": 0,
+        "avgScore": 84.5,
+        "avgMl": 94,
+        "avgEdge": 100,
+        "expectancyR": -1
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 7,
+        "tp1": 3,
+        "sl": 1,
+        "timeout": 3,
+        "invalid": 0,
+        "winRateTp1": 42.86,
+        "stopRate": 14.29,
+        "timeoutRate": 42.86,
+        "avgScore": 83.71,
+        "avgMl": 94,
+        "avgEdge": 100,
+        "expectancyR": 0.642
+      }
+    },
+    "aWatch": {
+      "all": {
+        "signals": 221,
+        "tp1": 46,
+        "sl": 87,
+        "timeout": 88,
+        "invalid": 0,
+        "winRateTp1": 20.81,
+        "stopRate": 39.37,
+        "timeoutRate": 39.82,
+        "avgScore": 71.6,
+        "avgMl": 70.43,
+        "avgEdge": 77,
+        "expectancyR": 0.043
+      },
+      "vn_stock": {
+        "signals": 61,
+        "tp1": 12,
+        "sl": 20,
+        "timeout": 29,
+        "invalid": 0,
+        "winRateTp1": 19.67,
+        "stopRate": 32.79,
+        "timeoutRate": 47.54,
+        "avgScore": 71.59,
+        "avgMl": 66,
+        "avgEdge": 72.1,
+        "expectancyR": 0.173
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 160,
+        "tp1": 34,
+        "sl": 67,
+        "timeout": 59,
+        "invalid": 0,
+        "winRateTp1": 21.25,
+        "stopRate": 41.88,
+        "timeoutRate": 36.88,
+        "avgScore": 71.6,
+        "avgMl": 72.13,
+        "avgEdge": 78.87,
+        "expectancyR": -0.006
+      }
+    },
+    "crystalArrow": {
+      "all": {
+        "signals": 141,
+        "tp1": 31,
+        "sl": 54,
+        "timeout": 56,
+        "invalid": 0,
+        "winRateTp1": 21.99,
+        "stopRate": 38.3,
+        "timeoutRate": 39.72,
+        "avgScore": 73.72,
+        "avgMl": 71.67,
+        "avgEdge": 77.95,
+        "expectancyR": 0.121
+      },
+      "vn_stock": {
+        "signals": 44,
+        "tp1": 9,
+        "sl": 14,
+        "timeout": 21,
+        "invalid": 0,
+        "winRateTp1": 20.45,
+        "stopRate": 31.82,
+        "timeoutRate": 47.73,
+        "avgScore": 73.5,
+        "avgMl": 68.39,
+        "avgEdge": 74.43,
+        "expectancyR": 0.219
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 97,
+        "tp1": 22,
+        "sl": 40,
+        "timeout": 35,
+        "invalid": 0,
+        "winRateTp1": 22.68,
+        "stopRate": 41.24,
+        "timeoutRate": 36.08,
+        "avgScore": 73.82,
+        "avgMl": 73.16,
+        "avgEdge": 79.55,
+        "expectancyR": 0.076
+      }
+    },
+    "mlConfidence60": {
+      "all": {
+        "signals": 166,
+        "tp1": 42,
+        "sl": 60,
+        "timeout": 64,
+        "invalid": 0,
+        "winRateTp1": 25.3,
+        "stopRate": 36.14,
+        "timeoutRate": 38.55,
+        "avgScore": 74.01,
+        "avgMl": 81.15,
+        "avgEdge": 88.65,
+        "expectancyR": 0.148
+      },
+      "vn_stock": {
+        "signals": 42,
+        "tp1": 10,
+        "sl": 14,
+        "timeout": 18,
+        "invalid": 0,
+        "winRateTp1": 23.81,
+        "stopRate": 33.33,
+        "timeoutRate": 42.86,
+        "avgScore": 73.88,
+        "avgMl": 77.43,
+        "avgEdge": 84.55,
+        "expectancyR": 0.198
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 124,
+        "tp1": 32,
+        "sl": 46,
+        "timeout": 46,
+        "invalid": 0,
+        "winRateTp1": 25.81,
+        "stopRate": 37.1,
+        "timeoutRate": 37.1,
+        "avgScore": 74.06,
+        "avgMl": 82.41,
+        "avgEdge": 90.04,
+        "expectancyR": 0.131
+      }
+    },
+    "mlConfidence70": {
+      "all": {
+        "signals": 129,
+        "tp1": 29,
+        "sl": 48,
+        "timeout": 52,
+        "invalid": 0,
+        "winRateTp1": 22.48,
+        "stopRate": 37.21,
+        "timeoutRate": 40.31,
+        "avgScore": 74.97,
+        "avgMl": 85.69,
+        "avgEdge": 93.56,
+        "expectancyR": 0.078
+      },
+      "vn_stock": {
+        "signals": 28,
+        "tp1": 6,
+        "sl": 10,
+        "timeout": 12,
+        "invalid": 0,
+        "winRateTp1": 21.43,
+        "stopRate": 35.71,
+        "timeoutRate": 42.86,
+        "avgScore": 75.18,
+        "avgMl": 82.79,
+        "avgEdge": 90.46,
+        "expectancyR": 0.063
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 101,
+        "tp1": 23,
+        "sl": 38,
+        "timeout": 40,
+        "invalid": 0,
+        "winRateTp1": 22.77,
+        "stopRate": 37.62,
+        "timeoutRate": 39.6,
+        "avgScore": 74.91,
+        "avgMl": 86.5,
+        "avgEdge": 94.42,
+        "expectancyR": 0.082
+      }
+    },
+    "mlExpectedRPositive": {
+      "all": {
+        "signals": 219,
+        "tp1": 48,
+        "sl": 85,
+        "timeout": 86,
+        "invalid": 0,
+        "winRateTp1": 21.92,
+        "stopRate": 38.81,
+        "timeoutRate": 39.27,
+        "avgScore": 72.24,
+        "avgMl": 73.4,
+        "avgEdge": 80.15,
+        "expectancyR": 0.067
+      },
+      "vn_stock": {
+        "signals": 59,
+        "tp1": 11,
+        "sl": 20,
+        "timeout": 28,
+        "invalid": 0,
+        "winRateTp1": 18.64,
+        "stopRate": 33.9,
+        "timeoutRate": 47.46,
+        "avgScore": 72.02,
+        "avgMl": 69.22,
+        "avgEdge": 75.54,
+        "expectancyR": 0.152
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 160,
+        "tp1": 37,
+        "sl": 65,
+        "timeout": 58,
+        "invalid": 0,
+        "winRateTp1": 23.13,
+        "stopRate": 40.63,
+        "timeoutRate": 36.25,
+        "avgScore": 72.33,
+        "avgMl": 74.94,
+        "avgEdge": 81.84,
+        "expectancyR": 0.036
+      }
+    },
+    "mlLowOrMediumRisk": {
+      "all": {
+        "signals": 211,
+        "tp1": 47,
+        "sl": 83,
+        "timeout": 81,
+        "invalid": 0,
+        "winRateTp1": 22.27,
+        "stopRate": 39.34,
+        "timeoutRate": 38.39,
+        "avgScore": 72.4,
+        "avgMl": 74.64,
+        "avgEdge": 81.51,
+        "expectancyR": 0.062
+      },
+      "vn_stock": {
+        "signals": 56,
+        "tp1": 11,
+        "sl": 20,
+        "timeout": 25,
+        "invalid": 0,
+        "winRateTp1": 19.64,
+        "stopRate": 35.71,
+        "timeoutRate": 44.64,
+        "avgScore": 72.36,
+        "avgMl": 70.8,
+        "avgEdge": 77.27,
+        "expectancyR": 0.136
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 155,
+        "tp1": 36,
+        "sl": 63,
+        "timeout": 56,
+        "invalid": 0,
+        "winRateTp1": 23.23,
+        "stopRate": 40.65,
+        "timeoutRate": 36.13,
+        "avgScore": 72.42,
+        "avgMl": 76.03,
+        "avgEdge": 83.04,
+        "expectancyR": 0.035
+      }
+    },
+    "ruleAWithMlPositive": {
+      "all": {
+        "signals": 216,
+        "tp1": 47,
+        "sl": 85,
+        "timeout": 84,
+        "invalid": 0,
+        "winRateTp1": 21.76,
+        "stopRate": 39.35,
+        "timeoutRate": 38.89,
+        "avgScore": 72.43,
+        "avgMl": 73.73,
+        "avgEdge": 80.51,
+        "expectancyR": 0.057
+      },
+      "vn_stock": {
+        "signals": 58,
+        "tp1": 11,
+        "sl": 20,
+        "timeout": 27,
+        "invalid": 0,
+        "winRateTp1": 18.97,
+        "stopRate": 34.48,
+        "timeoutRate": 46.55,
+        "avgScore": 72.24,
+        "avgMl": 69.6,
+        "avgEdge": 75.97,
+        "expectancyR": 0.132
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 158,
+        "tp1": 36,
+        "sl": 65,
+        "timeout": 57,
+        "invalid": 0,
+        "winRateTp1": 22.78,
+        "stopRate": 41.14,
+        "timeoutRate": 36.08,
+        "avgScore": 72.49,
+        "avgMl": 75.25,
+        "avgEdge": 82.18,
+        "expectancyR": 0.029
+      }
+    },
+    "smcFvgAligned": {
+      "all": {
+        "signals": 151,
+        "tp1": 30,
+        "sl": 57,
+        "timeout": 64,
+        "invalid": 0,
+        "winRateTp1": 19.87,
+        "stopRate": 37.75,
+        "timeoutRate": 42.38,
+        "avgScore": 72.22,
+        "avgMl": 73.89,
+        "avgEdge": 80.48,
+        "expectancyR": 0.021
+      },
+      "vn_stock": {
+        "signals": 41,
+        "tp1": 5,
+        "sl": 14,
+        "timeout": 22,
+        "invalid": 0,
+        "winRateTp1": 12.2,
+        "stopRate": 34.15,
+        "timeoutRate": 53.66,
+        "avgScore": 71.02,
+        "avgMl": 67.27,
+        "avgEdge": 73.34,
+        "expectancyR": 0.009
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 110,
+        "tp1": 25,
+        "sl": 43,
+        "timeout": 42,
+        "invalid": 0,
+        "winRateTp1": 22.73,
+        "stopRate": 39.09,
+        "timeoutRate": 38.18,
+        "avgScore": 72.66,
+        "avgMl": 76.36,
+        "avgEdge": 83.14,
+        "expectancyR": 0.026
+      }
+    },
+    "smcObBosAligned": {
+      "all": {
+        "signals": 118,
+        "tp1": 29,
+        "sl": 45,
+        "timeout": 44,
+        "invalid": 0,
+        "winRateTp1": 24.58,
+        "stopRate": 38.14,
+        "timeoutRate": 37.29,
+        "avgScore": 73.89,
+        "avgMl": 81.02,
+        "avgEdge": 88.07,
+        "expectancyR": 0.092
+      },
+      "vn_stock": {
+        "signals": 26,
+        "tp1": 4,
+        "sl": 12,
+        "timeout": 10,
+        "invalid": 0,
+        "winRateTp1": 15.38,
+        "stopRate": 46.15,
+        "timeoutRate": 38.46,
+        "avgScore": 74.04,
+        "avgMl": 78.88,
+        "avgEdge": 85.65,
+        "expectancyR": -0.127
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 92,
+        "tp1": 25,
+        "sl": 33,
+        "timeout": 34,
+        "invalid": 0,
+        "winRateTp1": 27.17,
+        "stopRate": 35.87,
+        "timeoutRate": 36.96,
+        "avgScore": 73.85,
+        "avgMl": 81.62,
+        "avgEdge": 88.75,
+        "expectancyR": 0.153
+      }
+    },
+    "smcConfluence3": {
+      "all": {
+        "signals": 142,
+        "tp1": 33,
+        "sl": 54,
+        "timeout": 55,
+        "invalid": 0,
+        "winRateTp1": 23.24,
+        "stopRate": 38.03,
+        "timeoutRate": 38.73,
+        "avgScore": 72.8,
+        "avgMl": 77.01,
+        "avgEdge": 83.84,
+        "expectancyR": 0.093
+      },
+      "vn_stock": {
+        "signals": 38,
+        "tp1": 7,
+        "sl": 15,
+        "timeout": 16,
+        "invalid": 0,
+        "winRateTp1": 18.42,
+        "stopRate": 39.47,
+        "timeoutRate": 42.11,
+        "avgScore": 72.05,
+        "avgMl": 72.39,
+        "avgEdge": 79.08,
+        "expectancyR": 0.031
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 104,
+        "tp1": 26,
+        "sl": 39,
+        "timeout": 39,
+        "invalid": 0,
+        "winRateTp1": 25,
+        "stopRate": 37.5,
+        "timeoutRate": 37.5,
+        "avgScore": 73.07,
+        "avgMl": 78.69,
+        "avgEdge": 85.58,
+        "expectancyR": 0.116
+      }
+    },
+    "ruleAWithSmcConfluence": {
+      "all": {
+        "signals": 140,
+        "tp1": 32,
+        "sl": 54,
+        "timeout": 54,
+        "invalid": 0,
+        "winRateTp1": 22.86,
+        "stopRate": 38.57,
+        "timeoutRate": 38.57,
+        "avgScore": 72.99,
+        "avgMl": 77.34,
+        "avgEdge": 84.21,
+        "expectancyR": 0.074
+      },
+      "vn_stock": {
+        "signals": 37,
+        "tp1": 7,
+        "sl": 15,
+        "timeout": 15,
+        "invalid": 0,
+        "winRateTp1": 18.92,
+        "stopRate": 40.54,
+        "timeoutRate": 40.54,
+        "avgScore": 72.41,
+        "avgMl": 73.08,
+        "avgEdge": 79.84,
+        "expectancyR": -0.003
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 103,
+        "tp1": 25,
+        "sl": 39,
+        "timeout": 39,
+        "invalid": 0,
+        "winRateTp1": 24.27,
+        "stopRate": 37.86,
+        "timeoutRate": 37.86,
+        "avgScore": 73.2,
+        "avgMl": 78.87,
+        "avgEdge": 85.78,
+        "expectancyR": 0.102
+      }
+    },
+    "topNByMlEdgePerBar": {
+      "all": {
+        "signals": 135,
+        "tp1": 29,
+        "sl": 53,
+        "timeout": 53,
+        "invalid": 0,
+        "winRateTp1": 21.48,
+        "stopRate": 39.26,
+        "timeoutRate": 39.26,
+        "avgScore": 73.3,
+        "avgMl": 79.26,
+        "avgEdge": 86.53,
+        "expectancyR": 0.016
+      },
+      "vn_stock": {
+        "signals": 10,
+        "tp1": 1,
+        "sl": 4,
+        "timeout": 5,
+        "invalid": 0,
+        "winRateTp1": 10,
+        "stopRate": 40,
+        "timeoutRate": 50,
+        "avgScore": 76.2,
+        "avgMl": 89.1,
+        "avgEdge": 97.2,
+        "expectancyR": -0.147
+      },
+      "vn_index": {
+        "signals": 0,
+        "tp1": 0,
+        "sl": 0,
+        "timeout": 0,
+        "invalid": 0,
+        "winRateTp1": 0,
+        "stopRate": 0,
+        "timeoutRate": 0,
+        "avgScore": 0,
+        "avgMl": 0,
+        "avgEdge": 0,
+        "expectancyR": 0
+      },
+      "crypto": {
+        "signals": 125,
+        "tp1": 28,
+        "sl": 49,
+        "timeout": 48,
+        "invalid": 0,
+        "winRateTp1": 22.4,
+        "stopRate": 39.2,
+        "timeoutRate": 38.4,
+        "avgScore": 73.06,
+        "avgMl": 78.47,
+        "avgEdge": 85.67,
+        "expectancyR": 0.029
+      }
+    }
+  },
+  "summary": {
+    "bestVariants": [
+      {
+        "name": "executableAPlus",
+        "signals": 9,
+        "expectancyR": 0.277,
+        "winRateTp1": 33.33
+      },
+      {
+        "name": "mlConfidence60",
+        "signals": 166,
+        "expectancyR": 0.148,
+        "winRateTp1": 25.3
+      },
+      {
+        "name": "crystalArrow",
+        "signals": 141,
+        "expectancyR": 0.121,
+        "winRateTp1": 21.99
+      },
+      {
+        "name": "smcConfluence3",
+        "signals": 142,
+        "expectancyR": 0.093,
+        "winRateTp1": 23.24
+      },
+      {
+        "name": "smcObBosAligned",
+        "signals": 118,
+        "expectancyR": 0.092,
+        "winRateTp1": 24.58
+      }
+    ],
+    "ruleExpectancyR": 0.064,
+    "bestExpectancyR": 0.277,
+    "bestImprovementR": 0.213,
+    "promotionDecision": "baseline scorer evaluated; use SMC/ML variants as routing filters only"
+  },
+  "elapsedMs": 124238.36,
+  "caveats": [
+    "Research-only rule-plus-ML ranking evaluation; production scanner gates are unchanged.",
+    "Uses closed H4 candles returned by the local API and conservative SL-first same-bar handling.",
+    "No fees, tax, slippage, liquidity constraints, or exchange-calendar edge cases are included."
+  ]
+}

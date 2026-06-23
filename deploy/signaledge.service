@@ -1,0 +1,26 @@
+[Unit]
+Description=SignalEdge scanner cockpit
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=signaledge
+Group=signaledge
+WorkingDirectory=/opt/signaledge
+EnvironmentFile=/etc/signaledge/signaledge.env
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+KillSignal=SIGTERM
+SyslogIdentifier=signaledge
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/signaledge/.data /var/lib/signaledge
+
+[Install]
+WantedBy=multi-user.target

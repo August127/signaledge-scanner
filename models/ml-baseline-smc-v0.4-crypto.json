@@ -1,0 +1,381 @@
+{
+  "modelVersion": "logistic-meta-scorer-2026-06-21",
+  "modelType": "logistic-regression-tabular",
+  "target": "hitTp1BeforeSlWithin10H4",
+  "featureVersion": "ml-tabular-features-v0.4",
+  "featureNames": [
+    "scoreTotal",
+    "rawScore",
+    "structureScore",
+    "momentumScore",
+    "entryScore",
+    "classificationAPlus",
+    "classificationA",
+    "directionBull",
+    "trendAligned",
+    "structureAligned",
+    "crystalConfirmed",
+    "crystalEarly",
+    "aligned",
+    "mtfComplete",
+    "mtfAlignedRatio",
+    "longTermAligned",
+    "volumePercentile",
+    "atrPercentile",
+    "bodyAtr",
+    "directionalEmaSlopeAtr",
+    "retestQuality",
+    "rejection",
+    "orderBlockAligned",
+    "freshBosAligned",
+    "freshChochAgainstDirection",
+    "structureEventFreshness",
+    "fairValueGapAligned",
+    "fairValueGapFreshness",
+    "fairValueGapAtr",
+    "spartanAligned",
+    "liquiditySweepAligned",
+    "marketCrypto",
+    "marketVnStock",
+    "marketVnIndex"
+  ],
+  "trainedAt": "2026-06-21T02:17:35.237Z",
+  "training": {
+    "input": "data/ml-training-smc-v0.4.jsonl",
+    "epochs": 900,
+    "learningRate": 0.03,
+    "l2": 0.12,
+    "validationRatio": 0.25,
+    "autoTune": true,
+    "marketFilter": [
+      "CRYPTO"
+    ],
+    "sampleDistribution": {
+      "CRYPTO": {
+        "samples": 686,
+        "positives": 136,
+        "negatives": 550
+      }
+    },
+    "samples": 515,
+    "positives": 118,
+    "negatives": 397,
+    "positiveRate": 0.2291,
+    "brier": 0.211014,
+    "logLoss": 0.611425,
+    "accuracy": 0.6932,
+    "auc": 0.7413
+  },
+  "validation": {
+    "samples": 171,
+    "positives": 18,
+    "negatives": 153,
+    "positiveRate": 0.1053,
+    "brier": 0.246783,
+    "logLoss": 0.686839,
+    "accuracy": 0.5263,
+    "auc": 0.2676
+  },
+  "baseline": {
+    "type": "constant-train-positive-rate",
+    "probability": 0.229126,
+    "validation": {
+      "samples": 171,
+      "positives": 18,
+      "negatives": 153,
+      "positiveRate": 0.1053,
+      "brier": 0.109525,
+      "logLoss": 0.387941,
+      "accuracy": 0.8947,
+      "auc": 0.5
+    }
+  },
+  "candidateSearch": [
+    {
+      "config": {
+        "epochs": 900,
+        "learningRate": 0.03,
+        "l2": 0.12
+      },
+      "training": {
+        "samples": 515,
+        "positives": 118,
+        "negatives": 397,
+        "positiveRate": 0.2291,
+        "brier": 0.211014,
+        "logLoss": 0.611425,
+        "accuracy": 0.6932,
+        "auc": 0.7413
+      },
+      "validation": {
+        "samples": 171,
+        "positives": 18,
+        "negatives": 153,
+        "positiveRate": 0.1053,
+        "brier": 0.246783,
+        "logLoss": 0.686839,
+        "accuracy": 0.5263,
+        "auc": 0.2676
+      }
+    },
+    {
+      "config": {
+        "epochs": 1200,
+        "learningRate": 0.02,
+        "l2": 0.2
+      },
+      "training": {
+        "samples": 515,
+        "positives": 118,
+        "negatives": 397,
+        "positiveRate": 0.2291,
+        "brier": 0.21485,
+        "logLoss": 0.620338,
+        "accuracy": 0.6796,
+        "auc": 0.7342
+      },
+      "validation": {
+        "samples": 171,
+        "positives": 18,
+        "negatives": 153,
+        "positiveRate": 0.1053,
+        "brier": 0.243855,
+        "logLoss": 0.680187,
+        "accuracy": 0.538,
+        "auc": 0.2669
+      }
+    },
+    {
+      "config": {
+        "epochs": 500,
+        "learningRate": 0.04,
+        "l2": 0.03
+      },
+      "training": {
+        "samples": 515,
+        "positives": 118,
+        "negatives": 397,
+        "positiveRate": 0.2291,
+        "brier": 0.207376,
+        "logLoss": 0.601848,
+        "accuracy": 0.6777,
+        "auc": 0.7494
+      },
+      "validation": {
+        "samples": 171,
+        "positives": 18,
+        "negatives": 153,
+        "positiveRate": 0.1053,
+        "brier": 0.255684,
+        "logLoss": 0.708948,
+        "accuracy": 0.5322,
+        "auc": 0.2607
+      }
+    },
+    {
+      "config": {
+        "epochs": 700,
+        "learningRate": 0.04,
+        "l2": 0.08
+      },
+      "training": {
+        "samples": 515,
+        "positives": 118,
+        "negatives": 397,
+        "positiveRate": 0.2291,
+        "brier": 0.208742,
+        "logLoss": 0.605846,
+        "accuracy": 0.6854,
+        "auc": 0.7456
+      },
+      "validation": {
+        "samples": 171,
+        "positives": 18,
+        "negatives": 153,
+        "positiveRate": 0.1053,
+        "brier": 0.249651,
+        "logLoss": 0.693767,
+        "accuracy": 0.5263,
+        "auc": 0.2603
+      }
+    },
+    {
+      "config": {
+        "epochs": 700,
+        "learningRate": 0.08,
+        "l2": 0.05
+      },
+      "training": {
+        "samples": 515,
+        "positives": 118,
+        "negatives": 397,
+        "positiveRate": 0.2291,
+        "brier": 0.206257,
+        "logLoss": 0.599477,
+        "accuracy": 0.6796,
+        "auc": 0.7505
+      },
+      "validation": {
+        "samples": 171,
+        "positives": 18,
+        "negatives": 153,
+        "positiveRate": 0.1053,
+        "brier": 0.253547,
+        "logLoss": 0.703814,
+        "accuracy": 0.5263,
+        "auc": 0.2538
+      }
+    },
+    {
+      "config": {
+        "epochs": 900,
+        "learningRate": 0.08,
+        "l2": 0.015
+      },
+      "training": {
+        "samples": 515,
+        "positives": 118,
+        "negatives": 397,
+        "positiveRate": 0.2291,
+        "brier": 0.203738,
+        "logLoss": 0.591974,
+        "accuracy": 0.6816,
+        "auc": 0.7558
+      },
+      "validation": {
+        "samples": 171,
+        "positives": 18,
+        "negatives": 153,
+        "positiveRate": 0.1053,
+        "brier": 0.263153,
+        "logLoss": 0.730383,
+        "accuracy": 0.5205,
+        "auc": 0.2375
+      }
+    }
+  ],
+  "warnings": [
+    "validation_auc_below_min:0.2676<0.55",
+    "validation_logloss_not_better_than_constant:0.686839>=0.387941",
+    "validation_brier_not_better_than_constant:0.246783>=0.109525"
+  ],
+  "intercept": -0.1432964005,
+  "weights": {
+    "scoreTotal": -0.0355266408,
+    "rawScore": 0.0102190007,
+    "structureScore": 0.006205452,
+    "momentumScore": 0.0157451949,
+    "entryScore": -0.0358420398,
+    "classificationAPlus": 0.0780686095,
+    "classificationA": -0.0784070549,
+    "directionBull": 0.0733133849,
+    "trendAligned": -0.0120714221,
+    "structureAligned": 0.0012299786,
+    "crystalConfirmed": -0.1069633637,
+    "crystalEarly": 0.1069633637,
+    "aligned": 0.1295245736,
+    "mtfComplete": 0,
+    "mtfAlignedRatio": 0.1746129631,
+    "longTermAligned": -0.2411814115,
+    "volumePercentile": 0.0962671389,
+    "atrPercentile": 0.280485973,
+    "bodyAtr": 0.0726439669,
+    "directionalEmaSlopeAtr": 0.0560370547,
+    "retestQuality": 0.0494106287,
+    "rejection": 0.0867500715,
+    "orderBlockAligned": 0.0698553265,
+    "freshBosAligned": 0.1095077074,
+    "freshChochAgainstDirection": 0.1015852366,
+    "structureEventFreshness": -0.1663439106,
+    "fairValueGapAligned": -0.0205201787,
+    "fairValueGapFreshness": -0.087785187,
+    "fairValueGapAtr": 0.0463801131,
+    "spartanAligned": 0.002549209,
+    "liquiditySweepAligned": 0.077413479,
+    "marketCrypto": 0,
+    "marketVnStock": 0,
+    "marketVnIndex": 0
+  },
+  "standardization": {
+    "mean": {
+      "scoreTotal": 0.728427,
+      "rawScore": 0.735379,
+      "structureScore": 0.860194,
+      "momentumScore": 0.602912,
+      "entryScore": 0.703559,
+      "classificationAPlus": 0.071845,
+      "classificationA": 0.912621,
+      "directionBull": 0.429126,
+      "trendAligned": 0.499029,
+      "structureAligned": 0.809709,
+      "crystalConfirmed": 0.623301,
+      "crystalEarly": 0.376699,
+      "aligned": 0.221359,
+      "mtfComplete": 1,
+      "mtfAlignedRatio": 0.581553,
+      "longTermAligned": 0.431068,
+      "volumePercentile": 0.533227,
+      "atrPercentile": 0.547253,
+      "bodyAtr": 0.405147,
+      "directionalEmaSlopeAtr": 0.36473,
+      "retestQuality": 0.630485,
+      "rejection": 0.372816,
+      "orderBlockAligned": 0.625243,
+      "freshBosAligned": 0.559223,
+      "freshChochAgainstDirection": 0.079612,
+      "structureEventFreshness": 0.869418,
+      "fairValueGapAligned": 0.642718,
+      "fairValueGapFreshness": 0.666365,
+      "fairValueGapAtr": 0.442537,
+      "spartanAligned": 0.702913,
+      "liquiditySweepAligned": 0.504854,
+      "marketCrypto": 1,
+      "marketVnStock": 0,
+      "marketVnIndex": 0
+    },
+    "scale": {
+      "scoreTotal": 0.063886,
+      "rawScore": 0.072782,
+      "structureScore": 0.100922,
+      "momentumScore": 0.190666,
+      "entryScore": 0.115162,
+      "classificationAPlus": 0.258482,
+      "classificationA": 0.282664,
+      "directionBull": 0.495433,
+      "trendAligned": 0.500485,
+      "structureAligned": 0.392913,
+      "crystalConfirmed": 0.48503,
+      "crystalEarly": 0.48503,
+      "aligned": 0.415565,
+      "mtfComplete": 1,
+      "mtfAlignedRatio": 0.322848,
+      "longTermAligned": 0.495707,
+      "volumePercentile": 0.303834,
+      "atrPercentile": 0.335224,
+      "bodyAtr": 0.369646,
+      "directionalEmaSlopeAtr": 0.527606,
+      "retestQuality": 0.312052,
+      "rejection": 0.484024,
+      "orderBlockAligned": 0.484531,
+      "freshBosAligned": 0.496963,
+      "freshChochAgainstDirection": 0.270954,
+      "structureEventFreshness": 0.11952,
+      "fairValueGapAligned": 0.479665,
+      "fairValueGapFreshness": 0.352573,
+      "fairValueGapAtr": 0.271879,
+      "spartanAligned": 0.45742,
+      "liquiditySweepAligned": 0.500463,
+      "marketCrypto": 1,
+      "marketVnStock": 1,
+      "marketVnIndex": 1
+    }
+  },
+  "operatingPolicy": {
+    "use": "decision-support confidence only",
+    "failSafe": "scanner falls back to rules-calibrated meta scorer if artifact is missing or invalid",
+    "cannotBypassExecutabilityGates": true,
+    "minValidationAuc": 0.55,
+    "mustBeatConstantBaseline": true,
+    "productionReady": false
+  }
+}

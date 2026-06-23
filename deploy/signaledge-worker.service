@@ -1,0 +1,26 @@
+[Unit]
+Description=SignalEdge background worker
+After=network-online.target signaledge.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=signaledge
+Group=signaledge
+WorkingDirectory=/opt/signaledge
+EnvironmentFile=/etc/signaledge/signaledge.env
+ExecStart=/usr/bin/npm run worker
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+KillSignal=SIGTERM
+SyslogIdentifier=signaledge-worker
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/signaledge/.data /var/lib/signaledge
+
+[Install]
+WantedBy=multi-user.target

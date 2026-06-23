@@ -1,0 +1,396 @@
+{
+  "modelVersion": "logistic-meta-scorer-2026-06-21",
+  "modelType": "logistic-regression-tabular",
+  "target": "hitTp1BeforeSlWithin10H4",
+  "featureVersion": "ml-tabular-features-v0.4",
+  "featureNames": [
+    "scoreTotal",
+    "rawScore",
+    "structureScore",
+    "momentumScore",
+    "entryScore",
+    "classificationAPlus",
+    "classificationA",
+    "directionBull",
+    "trendAligned",
+    "structureAligned",
+    "crystalConfirmed",
+    "crystalEarly",
+    "aligned",
+    "mtfComplete",
+    "mtfAlignedRatio",
+    "longTermAligned",
+    "volumePercentile",
+    "atrPercentile",
+    "bodyAtr",
+    "directionalEmaSlopeAtr",
+    "retestQuality",
+    "rejection",
+    "orderBlockAligned",
+    "freshBosAligned",
+    "freshChochAgainstDirection",
+    "structureEventFreshness",
+    "fairValueGapAligned",
+    "fairValueGapFreshness",
+    "fairValueGapAtr",
+    "spartanAligned",
+    "liquiditySweepAligned",
+    "marketCrypto",
+    "marketVnStock",
+    "marketVnIndex"
+  ],
+  "trainedAt": "2026-06-21T02:17:27.086Z",
+  "training": {
+    "input": "data/ml-training-smc-v0.4.jsonl",
+    "epochs": 1200,
+    "learningRate": 0.02,
+    "l2": 0.2,
+    "validationRatio": 0.25,
+    "autoTune": true,
+    "marketFilter": [
+      "ALL"
+    ],
+    "sampleDistribution": {
+      "CRYPTO": {
+        "samples": 686,
+        "positives": 136,
+        "negatives": 550
+      },
+      "VN30": {
+        "samples": 48,
+        "positives": 3,
+        "negatives": 45
+      },
+      "MIDCAP": {
+        "samples": 74,
+        "positives": 11,
+        "negatives": 63
+      },
+      "VN_INDEX": {
+        "samples": 3,
+        "positives": 0,
+        "negatives": 3
+      }
+    },
+    "samples": 609,
+    "positives": 120,
+    "negatives": 489,
+    "positiveRate": 0.197,
+    "brier": 0.21726,
+    "logLoss": 0.625165,
+    "accuracy": 0.6749,
+    "auc": 0.7225
+  },
+  "validation": {
+    "samples": 202,
+    "positives": 30,
+    "negatives": 172,
+    "positiveRate": 0.1485,
+    "brier": 0.267586,
+    "logLoss": 0.730246,
+    "accuracy": 0.5,
+    "auc": 0.4178
+  },
+  "baseline": {
+    "type": "constant-train-positive-rate",
+    "probability": 0.197044,
+    "validation": {
+      "samples": 202,
+      "positives": 30,
+      "negatives": 172,
+      "positiveRate": 0.1485,
+      "brier": 0.128813,
+      "logLoss": 0.4281,
+      "accuracy": 0.8515,
+      "auc": 0.5
+    }
+  },
+  "candidateSearch": [
+    {
+      "config": {
+        "epochs": 1200,
+        "learningRate": 0.02,
+        "l2": 0.2
+      },
+      "training": {
+        "samples": 609,
+        "positives": 120,
+        "negatives": 489,
+        "positiveRate": 0.197,
+        "brier": 0.21726,
+        "logLoss": 0.625165,
+        "accuracy": 0.6749,
+        "auc": 0.7225
+      },
+      "validation": {
+        "samples": 202,
+        "positives": 30,
+        "negatives": 172,
+        "positiveRate": 0.1485,
+        "brier": 0.267586,
+        "logLoss": 0.730246,
+        "accuracy": 0.5,
+        "auc": 0.4178
+      }
+    },
+    {
+      "config": {
+        "epochs": 900,
+        "learningRate": 0.03,
+        "l2": 0.12
+      },
+      "training": {
+        "samples": 609,
+        "positives": 120,
+        "negatives": 489,
+        "positiveRate": 0.197,
+        "brier": 0.213361,
+        "logLoss": 0.616325,
+        "accuracy": 0.6667,
+        "auc": 0.7316
+      },
+      "validation": {
+        "samples": 202,
+        "positives": 30,
+        "negatives": 172,
+        "positiveRate": 0.1485,
+        "brier": 0.274144,
+        "logLoss": 0.745269,
+        "accuracy": 0.4851,
+        "auc": 0.4039
+      }
+    },
+    {
+      "config": {
+        "epochs": 700,
+        "learningRate": 0.04,
+        "l2": 0.08
+      },
+      "training": {
+        "samples": 609,
+        "positives": 120,
+        "negatives": 489,
+        "positiveRate": 0.197,
+        "brier": 0.210949,
+        "logLoss": 0.61068,
+        "accuracy": 0.6601,
+        "auc": 0.7369
+      },
+      "validation": {
+        "samples": 202,
+        "positives": 30,
+        "negatives": 172,
+        "positiveRate": 0.1485,
+        "brier": 0.279975,
+        "logLoss": 0.759163,
+        "accuracy": 0.4703,
+        "auc": 0.3944
+      }
+    },
+    {
+      "config": {
+        "epochs": 500,
+        "learningRate": 0.04,
+        "l2": 0.03
+      },
+      "training": {
+        "samples": 609,
+        "positives": 120,
+        "negatives": 489,
+        "positiveRate": 0.197,
+        "brier": 0.209502,
+        "logLoss": 0.606902,
+        "accuracy": 0.665,
+        "auc": 0.7421
+      },
+      "validation": {
+        "samples": 202,
+        "positives": 30,
+        "negatives": 172,
+        "positiveRate": 0.1485,
+        "brier": 0.290691,
+        "logLoss": 0.785992,
+        "accuracy": 0.4752,
+        "auc": 0.3878
+      }
+    },
+    {
+      "config": {
+        "epochs": 700,
+        "learningRate": 0.08,
+        "l2": 0.05
+      },
+      "training": {
+        "samples": 609,
+        "positives": 120,
+        "negatives": 489,
+        "positiveRate": 0.197,
+        "brier": 0.208138,
+        "logLoss": 0.603987,
+        "accuracy": 0.6732,
+        "auc": 0.7431
+      },
+      "validation": {
+        "samples": 202,
+        "positives": 30,
+        "negatives": 172,
+        "positiveRate": 0.1485,
+        "brier": 0.287703,
+        "logLoss": 0.778372,
+        "accuracy": 0.4802,
+        "auc": 0.387
+      }
+    },
+    {
+      "config": {
+        "epochs": 900,
+        "learningRate": 0.08,
+        "l2": 0.015
+      },
+      "training": {
+        "samples": 609,
+        "positives": 120,
+        "negatives": 489,
+        "positiveRate": 0.197,
+        "brier": 0.205105,
+        "logLoss": 0.596311,
+        "accuracy": 0.6782,
+        "auc": 0.7508
+      },
+      "validation": {
+        "samples": 202,
+        "positives": 30,
+        "negatives": 172,
+        "positiveRate": 0.1485,
+        "brier": 0.305272,
+        "logLoss": 0.825553,
+        "accuracy": 0.4505,
+        "auc": 0.3771
+      }
+    }
+  ],
+  "warnings": [
+    "validation_auc_below_min:0.4178<0.55",
+    "validation_logloss_not_better_than_constant:0.730246>=0.4281",
+    "validation_brier_not_better_than_constant:0.267586>=0.128813"
+  ],
+  "intercept": -0.1203045918,
+  "weights": {
+    "scoreTotal": 0.0218300256,
+    "rawScore": 0.0395442226,
+    "structureScore": 0.0485711472,
+    "momentumScore": 0.0096941447,
+    "entryScore": -0.0087262463,
+    "classificationAPlus": -0.0251885122,
+    "classificationA": 0.0112272252,
+    "directionBull": -0.0171161813,
+    "trendAligned": 0.0333294408,
+    "structureAligned": 0.0088364967,
+    "crystalConfirmed": -0.0791139614,
+    "crystalEarly": 0.0829625792,
+    "aligned": 0.0479575455,
+    "mtfComplete": 0,
+    "mtfAlignedRatio": 0.1009141497,
+    "longTermAligned": -0.2122483879,
+    "volumePercentile": 0.0506844057,
+    "atrPercentile": 0.1733048364,
+    "bodyAtr": 0.0347783781,
+    "directionalEmaSlopeAtr": 0.0462558381,
+    "retestQuality": 0.0337940892,
+    "rejection": 0.0529156689,
+    "orderBlockAligned": 0.0783753729,
+    "freshBosAligned": 0.0244464047,
+    "freshChochAgainstDirection": 0.059707158,
+    "structureEventFreshness": -0.1495608951,
+    "fairValueGapAligned": -0.041830778,
+    "fairValueGapFreshness": -0.0951377983,
+    "fairValueGapAtr": 0.0038017373,
+    "spartanAligned": 0.0275055436,
+    "liquiditySweepAligned": 0.0942066744,
+    "marketCrypto": 0.0875080612,
+    "marketVnStock": -0.0787991571,
+    "marketVnIndex": -0.0543377273
+  },
+  "standardization": {
+    "mean": {
+      "scoreTotal": 0.721773,
+      "rawScore": 0.728144,
+      "structureScore": 0.852463,
+      "momentumScore": 0.581445,
+      "entryScore": 0.711384,
+      "classificationAPlus": 0.050903,
+      "classificationA": 0.929392,
+      "directionBull": 0.417077,
+      "trendAligned": 0.46798,
+      "structureAligned": 0.79803,
+      "crystalConfirmed": 0.627258,
+      "crystalEarly": 0.3711,
+      "aligned": 0.188834,
+      "mtfComplete": 1,
+      "mtfAlignedRatio": 0.557882,
+      "longTermAligned": 0.380952,
+      "volumePercentile": 0.509969,
+      "atrPercentile": 0.464675,
+      "bodyAtr": 0.391046,
+      "directionalEmaSlopeAtr": 0.332599,
+      "retestQuality": 0.652381,
+      "rejection": 0.385878,
+      "orderBlockAligned": 0.607553,
+      "freshBosAligned": 0.528736,
+      "freshChochAgainstDirection": 0.085386,
+      "structureEventFreshness": 0.867269,
+      "fairValueGapAligned": 0.6289,
+      "fairValueGapFreshness": 0.665792,
+      "fairValueGapAtr": 0.457568,
+      "spartanAligned": 0.679803,
+      "liquiditySweepAligned": 0.535304,
+      "marketCrypto": 0.794745,
+      "marketVnStock": 0.200328,
+      "marketVnIndex": 0.004926
+    },
+    "scale": {
+      "scoreTotal": 0.063098,
+      "rawScore": 0.072015,
+      "structureScore": 0.099206,
+      "momentumScore": 0.187738,
+      "entryScore": 0.113707,
+      "classificationAPlus": 0.219981,
+      "classificationA": 0.256379,
+      "directionBull": 0.493481,
+      "trendAligned": 0.499384,
+      "structureAligned": 0.4018,
+      "crystalConfirmed": 0.483932,
+      "crystalEarly": 0.483496,
+      "aligned": 0.391699,
+      "mtfComplete": 1,
+      "mtfAlignedRatio": 0.320995,
+      "longTermAligned": 0.48602,
+      "volumePercentile": 0.318066,
+      "atrPercentile": 0.351968,
+      "bodyAtr": 0.36642,
+      "directionalEmaSlopeAtr": 0.520334,
+      "retestQuality": 0.310239,
+      "rejection": 0.487202,
+      "orderBlockAligned": 0.488697,
+      "freshBosAligned": 0.499584,
+      "freshChochAgainstDirection": 0.279685,
+      "structureEventFreshness": 0.12133,
+      "fairValueGapAligned": 0.483496,
+      "fairValueGapFreshness": 0.353116,
+      "fairValueGapAtr": 0.284353,
+      "spartanAligned": 0.466936,
+      "liquiditySweepAligned": 0.499162,
+      "marketCrypto": 0.404219,
+      "marketVnStock": 0.400575,
+      "marketVnIndex": 0.070071
+    }
+  },
+  "operatingPolicy": {
+    "use": "decision-support confidence only",
+    "failSafe": "scanner falls back to rules-calibrated meta scorer if artifact is missing or invalid",
+    "cannotBypassExecutabilityGates": true,
+    "minValidationAuc": 0.55,
+    "mustBeatConstantBaseline": true,
+    "productionReady": false
+  }
+}
